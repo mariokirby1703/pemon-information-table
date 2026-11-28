@@ -7178,5 +7178,25 @@
     "SFX": 2,
     "rateDate": "",
     "firstSeen": "28.11.2026"
+  },
+  {
+    "number": 360,
+    "level": "A Nameless Star",
+    "creator": "MadisonYuko",
+    "ID": 123574741,
+    "difficulty": "Demon",
+    "rating": "Unrated",
+    "userCoins": 2,
+    "estimatedTime": null,
+    "objects": 65535,
+    "checkpoints": null,
+    "twop": false,
+    "primarySong": "vitamina de lua",
+    "artist": "AuSk",
+    "songID": 1163612,
+    "songs": 20,
+    "SFX": 95,
+    "rateDate": "",
+    "firstSeen": "28.11.2026"
   }
 ]
