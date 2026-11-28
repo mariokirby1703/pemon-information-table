@@ -7,8 +7,8 @@
     "difficulty": "Demon",
     "rating": "Unrated",
     "userCoins": 1,
-    "estimatedTime": 669,
-    "objects": 15482,
+    "estimatedTime": 787,
+    "objects": 15487,
     "checkpoints": null,
     "twop": false,
     "primarySong": "Soverney - Cassette",
@@ -7158,5 +7158,25 @@
     "SFX": 204,
     "rateDate": "",
     "firstSeen": "27.11.2026"
+  },
+  {
+    "number": 359,
+    "level": "Project arrhythmia",
+    "creator": "canteasy1",
+    "ID": 100914520,
+    "difficulty": "Demon",
+    "rating": "Unrated",
+    "userCoins": 0,
+    "estimatedTime": 97,
+    "objects": 9296,
+    "checkpoints": null,
+    "twop": true,
+    "primarySong": "« M",
+    "artist": "Schtiffles",
+    "songID": 727020,
+    "songs": 2,
+    "SFX": 2,
+    "rateDate": "",
+    "firstSeen": "28.11.2026"
   }
 ]
