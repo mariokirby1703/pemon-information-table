@@ -178,3 +178,19 @@ git pull
 
 The classic sync is also available as a manual GitHub Actions workflow;
 there is no hourly or separate scheduled GitHub job.
+
+### Classic sync interruption / resume
+
+Classic search pages and prepared entries are saved immediately in
+`.sync-state/classic-progress.sqlite3`, outside the data checkout.
+A repeat of the same command after an error or interruption reuses saved
+pages without another GD request and resumes the remaining work. The
+Awarded head is refreshed before publication to include new ratings.
+The journal is cleared only after all three output files are written.
+Live search omissions are reconciled via ID lookups and verified rated
+levels are included rather than aborting merely because they were omitted
+from the independent search. IDs outside the Awarded snapshot are treated
+as historical; the server does not supply independent rating timestamps.
+To intentionally discard checkpoints, stop the sync before deleting the
+SQLite file. An older version of the script did not save its search pages,
+so runs interrupted before this change cannot be restored from the text log.

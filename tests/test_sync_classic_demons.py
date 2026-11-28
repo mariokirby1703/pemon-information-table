@@ -1,4 +1,5 @@
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 from unittest.mock import patch
@@ -46,6 +47,42 @@ class ClassicSyncTests(unittest.TestCase):
         self.assertEqual(entry["primarySong"], "Manual")
         self.assertEqual(entry["objects"], 100000)
         self.assertNotIn("rateDate", entry)
+
+    def test_checkpoint_survives_reopen(self):
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / "progress.sqlite3"
+            journal = classic.Journal(path, "test")
+            key = classic.page_key(11, 0, {})
+            journal.put(key, "saved response")
+            journal.close()
+            reopened = classic.Journal(path, "test")
+            try:
+                self.assertEqual(reopened.get(key), "saved response")
+                reopened.clear()
+                self.assertIsNone(reopened.get(key))
+            finally:
+                reopened.close()
+
+    def test_resume_replays_page_without_network(self):
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / "progress.sqlite3"
+            journal = classic.Journal(path, "test")
+            raw = "1:123:2:Example:15:3:17:1:18:10###20:0:10"
+            with patch.object(classic, "request_page", side_effect=[
+                classic.parse_page(raw), RuntimeError("connection lost")
+            ]):
+                with self.assertRaises(RuntimeError):
+                    classic.scan(11, anchor=classic.ANCHOR, journal=journal)
+            journal.close()
+            journal = classic.Journal(path, "test")
+            anchor_raw = f"1:{classic.ANCHOR}:2:Celestial Radiance:15:3:17:1:18:10###20:10:10"
+            try:
+                with patch.object(classic, "request_page", return_value=classic.parse_page(anchor_raw)) as request:
+                    found = classic.scan(11, anchor=classic.ANCHOR, journal=journal)
+                request.assert_called_once_with(11, 1)
+                self.assertEqual(list(found), ["123", classic.ANCHOR])
+            finally:
+                journal.close()
 
     def test_scan_cannot_silently_truncate_awarded(self):
         with patch.object(classic, "request_page", return_value=("raw", [row(1)], (1, 0, 10))):
