@@ -145,3 +145,36 @@ level downloads are reused if their source metadata and existing record still
 match. Checkpoints are kept outside the Git checkout and cleared only after
 the respective data files have been saved successfully. The public website
 is updated after the usual successful commit/push, not after every download.
+
+## Rated classic demons
+
+The existing Windows logon task now runs a separate classic demon sync after
+the platformer sync. Each has its own success marker and commit; a successful
+platformer sync is not repeated just because the classic scan failed.
+Classic data is published to `src/assets/demon_ids.txt` and
+`src/assets/demons.json`, with consecutive numbers and no rateDate.
+The initial scan reads the official Awarded search (type 11) down to
+Celestial Radiance (15195827), plus an independent rated search split by classic
+length. Rated levels outside that Awarded segment are sorted by ascending ID,
+then Celestial Radiance and later Awarded levels follow in oldest-to-newest
+server order. Platformers and non-demons are excluded. Later runs repeat the
+Awarded scan and refresh the historical IDs via batched search requests.
+The small demon-order.json marker records the ordering version, not dates.
+The scan uses search metadata rather than downloading every level individually;
+existing manual NONG/UNKNOWN fields and uncapped object counts are preserved.
+The current rated snapshot excludes levels no longer returned as rated, with
+guards against incomplete or suspiciously truncated responses.
+The first scan can be substantially longer than a platformer scan. If the
+server does not expose the anchor or the full required history, it aborts
+rather than inventing the order. The existing Windows task does not need
+reinstallation, but the local scripts must be updated with git pull.
+
+```powershell
+git pull
+.\.sync-state\venv\Scripts\python.exe scripts/run_daily_sync.py --force --classic-only
+# Repeat the independent rated discovery if necessary:
+.\.sync-state\venv\Scripts\python.exe scripts/run_daily_sync.py --force --classic-only --all
+```
+
+The classic sync is also available as a manual GitHub Actions workflow;
+there is no hourly or separate scheduled GitHub job.

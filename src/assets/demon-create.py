@@ -509,7 +509,7 @@ def load_sorted_ids(filepath: str) -> list[str]:
     with open(filepath, "r", encoding="utf-8") as f:
         ids_in_file = [line.strip() for line in f if line.strip().isdigit()]
 
-    sorted_unique_ids = [str(x) for x in sorted({int(level_id) for level_id in ids_in_file})]
+    sorted_unique_ids = list(dict.fromkeys(str(int(level_id)) for level_id in ids_in_file))
 
     if ids_in_file != sorted_unique_ids:
         with open(filepath, "w", encoding="utf-8") as f:
@@ -517,7 +517,7 @@ def load_sorted_ids(filepath: str) -> list[str]:
                 f.write("\n".join(sorted_unique_ids) + "\n")
             else:
                 f.write("")
-        print(f"[i] Sorted and normalized {filepath} ({len(sorted_unique_ids)} IDs).")
+        print(f"[i] Deduplicated and normalized (preserved table order) {filepath} ({len(sorted_unique_ids)} IDs).")
 
     return sorted_unique_ids
 

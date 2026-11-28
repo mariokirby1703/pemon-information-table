@@ -1,4 +1,4 @@
-"""Run one lightweight Platformer Demon sync per Berlin day and push data."""
+"""Run rated/unrated platformer and classic demon syncs once per Berlin day."""
 import argparse
 from datetime import datetime
 from zoneinfo import ZoneInfo
@@ -16,8 +16,11 @@ CHECKOUT = RUNTIME / "checkout"
 RATED_FILES = ["src/assets/pemons.json", "src/assets/pemon_ids.txt"]
 UNRATED_FILES = ["src/assets/unrated-pemons.json", "src/assets/unrated-pemon-ids.txt"]
 DATA_FILES = RATED_FILES + UNRATED_FILES
+CLASSIC_FILES = ["src/assets/demons.json", "src/assets/demon_ids.txt", "src/assets/demon-order.json"]
 
 def dataset_options(dataset):
+    if dataset == "classic":
+        return [], CLASSIC_FILES
     if dataset == "rated":
         return ["--rated-only"], DATA_FILES
     if dataset == "unrated":
@@ -32,21 +35,23 @@ def berlin_today():
     return datetime.now(ZoneInfo("Europe/Berlin")).date().isoformat()
 
 
-def already_synced_today(today=None):
+def already_synced_today(today=None, state_path=None):
     """Only successful sync-and-push runs count towards the daily limit."""
     today = today or berlin_today()
-    if not SUCCESS_STATE.exists():
+    state_path = state_path or SUCCESS_STATE
+    if not state_path.exists():
         return False
-    data = json.loads(SUCCESS_STATE.read_text(encoding="utf-8"))
+    data = json.loads(state_path.read_text(encoding="utf-8"))
     return data.get("date") == today
 
 
-def record_success(today=None):
+def record_success(today=None, state_path=None):
     today = today or berlin_today()
     RUNTIME.mkdir(exist_ok=True)
-    temporary = SUCCESS_STATE.with_suffix(".tmp")
+    state_path = state_path or SUCCESS_STATE
+    temporary = state_path.with_suffix(".tmp")
     temporary.write_text(json.dumps({"date": today}) + "\n", encoding="utf-8")
-    os.replace(temporary, SUCCESS_STATE)
+    os.replace(temporary, state_path)
 
 
 
@@ -115,9 +120,13 @@ def main(check_only=False, full=False, dataset='both'):
         print("Preflight passed: checkout clean and GitHub push access available.", flush=True)
         return
     print(f"Sync scope: {dataset} ({'full' if full else 'watch'} mode)", flush=True)
-    run(sys.executable, "-u", str(ROOT / "scripts/sync_pemons.py"),
-        "--all" if full else "--watch", "--data-root", str(CHECKOUT),
-        *dataset_args, cwd=ROOT)
+    if dataset == "classic":
+        run(sys.executable, "-u", str(ROOT / "scripts/sync_classic_demons.py"),
+            "--data-root", str(CHECKOUT), *(["--all"] if full else []), cwd=ROOT)
+    else:
+        run(sys.executable, "-u", str(ROOT / "scripts/sync_pemons.py"),
+            "--all" if full else "--watch", "--data-root", str(CHECKOUT),
+            *dataset_args, cwd=ROOT)
     run(git, "add", "--", *data_files)
     diff = subprocess.run([git, "diff", "--cached", "--quiet"], cwd=CHECKOUT,
                           stdin=subprocess.DEVNULL, stdout=sys.stdout, stderr=sys.stderr)
@@ -129,7 +138,8 @@ def main(check_only=False, full=False, dataset='both'):
     name = run(git, "config", "user.name", cwd=ROOT, capture=True)
     email = run(git, "config", "user.email", cwd=ROOT, capture=True)
     run(git, "-c", f"user.name={name}", "-c", f"user.email={email}",
-        "commit", "-m", "chore: daily platformer demon data sync")
+        "commit", "-m", "chore: daily classic demon data sync" if dataset == "classic"
+        else "chore: daily platformer demon data sync")
     run(git, "pull", "--rebase", "origin", "main")
     run(git, "push", "origin", "HEAD:main")
 
@@ -142,6 +152,7 @@ def parse_args(argv=None):
     scope = parser.add_mutually_exclusive_group()
     scope.add_argument("--rated-only", dest="dataset", action="store_const", const="rated")
     scope.add_argument("--unrated-only", dest="dataset", action="store_const", const="unrated")
+    scope.add_argument("--classic-only", dest="dataset", action="store_const", const="classic")
     parser.set_defaults(dataset="both")
     return parser.parse_args(argv)
 
@@ -161,15 +172,28 @@ if __name__ == "__main__":
         try:
             with exclusive_run() as acquired:
                 if acquired:
-                    if not check and not force and dataset == "both" and already_synced_today():
-                        print("Today's Pemon sync already succeeded; skipping.", flush=True)
+                    if check:
+                        main(check_only=True, full=full, dataset=dataset)
                     else:
-                        main(check_only=check, full=full, dataset=dataset)
-                        if not check and dataset == "both":
-                            record_success()
-                            print(f"Daily sync completed for {berlin_today()}.", flush=True)
-                        elif not check:
-                            print(f"{dataset.capitalize()}-only sync completed for {berlin_today()}; daily marker unchanged.", flush=True)
+                        scopes = ["both", "classic"] if dataset == "both" else [dataset]
+                        failed = False
+                        for scope in scopes:
+                            state = (RUNTIME / "classic-last-success.json" if scope == "classic"
+                                     else SUCCESS_STATE if scope == "both" else None)
+                            if state is not None and not force and already_synced_today(state_path=state):
+                                print(f"Today's {scope} sync already succeeded; skipping.", flush=True)
+                                continue
+                            try:
+                                main(full=full, dataset=scope)
+                                if state is not None:
+                                    record_success(state_path=state)
+                                print(f"{scope.capitalize()} sync completed for {berlin_today()}.", flush=True)
+                            except Exception:
+                                import traceback
+                                traceback.print_exc()
+                                failed = True
+                        if failed:
+                            raise SystemExit(1)
         except Exception:
             import traceback
             traceback.print_exc()
