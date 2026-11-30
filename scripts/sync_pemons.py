@@ -282,6 +282,45 @@ def read_unrated_ids():
     return ids
 
 
+def pending_list_file():
+    return builder.OUTPUT_FILE.with_name("unrated-pemon-list-imports.txt")
+
+
+def parse_list_ids(raw, list_id):
+    """Match the exact GD list ID and preserve its level order."""
+    for chunk in raw.split("#", 1)[0].split("|"):
+        row = builder._kv_block(chunk)
+        if row.get("1") != str(list_id):
+            continue
+        ids = row.get("51", "").split(",")
+        if not ids or any(not item.isdigit() or int(item) <= 0 for item in ids):
+            raise RuntimeError(f"GD list {list_id} returned invalid or empty level IDs")
+        return list(dict.fromkeys(ids))
+    raise RuntimeError(f"GD list {list_id} was not found in the response")
+
+
+def read_pending_list_levels():
+    path = pending_list_file()
+    if not path.exists():
+        return []
+    list_ids = list(dict.fromkeys(path.read_text(encoding="utf-8-sig").split()))
+    if any(not value.isdigit() or int(value) <= 0 for value in list_ids):
+        raise ValueError("unrated-pemon-list-imports.txt must contain numeric GD list IDs")
+    result = []
+    for list_id in list_ids:
+        response = builder._post(
+            f"{builder.BASE}/getGJLevelLists.php",
+            data={"secret": builder.SECRET, "type": "0", "str": list_id,
+                  "page": "0", "gameVersion": "22", "binaryVersion": "51"},
+            headers=builder.HEADERS,
+        )
+        response.raise_for_status()
+        ids = parse_list_ids(response.text.strip(), list_id)
+        print(f"GD list {list_id}: {len(ids)} unique level IDs: {', '.join(ids)}", flush=True)
+        result.extend(ids)
+    return list(dict.fromkeys(result))
+
+
 def prepare_unrated(full=False, promotions=None):
     """Track all previously discovered and manually added IDs, even outside Hyped."""
     output = builder.OUTPUT_FILE.with_name("unrated-pemons.json")
@@ -292,7 +331,14 @@ def prepare_unrated(full=False, promotions=None):
     previous = state.get("fingerprints", {})
     discovered = discover(full=True, hyped=True)
     rated_ids = {str(entry["ID"]) for entry in builder.load_existing_data(builder.OUTPUT_FILE)}
-    ids = list(dict.fromkeys([*read_unrated_ids(), *old_by_id, *discovered]))
+    existing_ids = list(dict.fromkeys([*read_unrated_ids(), *old_by_id]))
+    list_levels = read_pending_list_levels()
+    new_list_ids = [value for value in list_levels
+                    if value not in existing_ids and value not in rated_ids]
+    if list_levels:
+        print(f"List import: {len(new_list_ids)} new candidates; "
+              f"{len(list_levels) - len(new_list_ids)} already tracked or rated.", flush=True)
+    ids = list(dict.fromkeys([*existing_ids, *new_list_ids, *discovered]))
     today = datetime.now(ZoneInfo("Europe/Berlin")).strftime("%d.%m.%Y")
     result, fingerprints = [], {}
     downloaded = unavailable = skipped = 0
@@ -465,6 +511,11 @@ def save_unrated(prepared):
     atomic_json(state_path, {"fingerprints": {
         value: fingerprints.get(value) for value in tracked_ids
     }})
+    # Consume the one-time import queue only after successful publication.
+    queue = pending_list_file()
+    if queue.exists() and queue.read_text(encoding="utf-8-sig").strip():
+        queue.write_text("", encoding="utf-8")
+        print("GD list import queue completed.", flush=True)
     Progress("unrated").clear()
 
 

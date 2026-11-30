@@ -194,3 +194,16 @@ as historical; the server does not supply independent rating timestamps.
 To intentionally discard checkpoints, stop the sync before deleting the
 SQLite file. An older version of the script did not save its search pages,
 so runs interrupted before this change cannot be restored from the text log.
+
+### Import a Geometry Dash list into Unrated Pemons
+
+Add one GD **list ID** per line to `src/assets/unrated-pemon-list-imports.txt`.
+The next unrated or combined sync retrieves its level IDs in list order,
+skips existing and already known rated IDs, and sends new candidates through
+the ordinary unrated verification and checkpoint pipeline. The queue is
+cleared only after the unrated data is successfully saved. It is not a
+recurring subscription to the list. To run immediately:
+```powershell
+git pull
+.\.sync-state\venv\Scripts\python.exe scripts/run_daily_sync.py --force --unrated-only
+```

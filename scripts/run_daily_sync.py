@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parents[1]
 RUNTIME = ROOT / ".sync-state"
 CHECKOUT = RUNTIME / "checkout"
 RATED_FILES = ["src/assets/pemons.json", "src/assets/pemon_ids.txt"]
-UNRATED_FILES = ["src/assets/unrated-pemons.json", "src/assets/unrated-pemon-ids.txt"]
+UNRATED_FILES = ["src/assets/unrated-pemons.json", "src/assets/unrated-pemon-ids.txt", "src/assets/unrated-pemon-list-imports.txt"]
 DATA_FILES = RATED_FILES + UNRATED_FILES
 CLASSIC_FILES = ["src/assets/demons.json", "src/assets/demon_ids.txt", "src/assets/demon-order.json"]
 
