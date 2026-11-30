@@ -18875,7 +18875,7 @@
     "rating": "Legendary",
     "userCoins": 3,
     "estimatedTime": 3150,
-    "objects": 52868,
+    "objects": 53165,
     "checkpoints": null,
     "twop": true,
     "primarySong": "Merry-Go-Round Of Evil",
@@ -18932,14 +18932,14 @@
     "rating": "Rated",
     "userCoins": 0,
     "estimatedTime": 150,
-    "objects": 42938,
+    "objects": 49542,
     "checkpoints": null,
     "twop": false,
     "primarySong": "Supernatural",
     "artist": "zenkusaa",
     "songID": 1172938,
-    "songs": 5,
-    "SFX": 20,
+    "songs": 7,
+    "SFX": 24,
     "rateDate": "24.11.2026"
   },
   {
@@ -19036,5 +19036,24 @@
     "songs": 8,
     "SFX": 10,
     "rateDate": "27.11.2026"
+  },
+  {
+    "number": 1003,
+    "level": "Interval",
+    "creator": "zibai",
+    "ID": 152488386,
+    "difficulty": "Extreme Demon",
+    "rating": "Featured",
+    "userCoins": 0,
+    "estimatedTime": 132,
+    "objects": 23500,
+    "checkpoints": null,
+    "twop": false,
+    "primarySong": "[BOF:ET] Interval",
+    "artist": "Noisysundae",
+    "songID": 1162282,
+    "songs": 1,
+    "SFX": 0,
+    "rateDate": "30.11.2026"
   }
 ]
