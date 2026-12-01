@@ -7638,5 +7638,25 @@
     "SFX": 1,
     "rateDate": "",
     "firstSeen": "30.11.2026"
+  },
+  {
+    "number": 383,
+    "level": "Trials and Error",
+    "creator": "Csernx",
+    "ID": 125990099,
+    "difficulty": "Demon",
+    "rating": "Unrated",
+    "userCoins": 3,
+    "estimatedTime": 103,
+    "objects": 9546,
+    "checkpoints": null,
+    "twop": false,
+    "primarySong": "Shine",
+    "artist": "Spektrem",
+    "songID": 10011193,
+    "songs": 1,
+    "SFX": 0,
+    "rateDate": "",
+    "firstSeen": "01.12.2026"
   }
 ]
