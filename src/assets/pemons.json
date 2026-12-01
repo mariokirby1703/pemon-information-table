@@ -19046,7 +19046,7 @@
     "rating": "Featured",
     "userCoins": 0,
     "estimatedTime": 132,
-    "objects": 23500,
+    "objects": 23503,
     "checkpoints": null,
     "twop": false,
     "primarySong": "[BOF:ET] Interval",
@@ -19055,5 +19055,24 @@
     "songs": 1,
     "SFX": 0,
     "rateDate": "30.11.2026"
+  },
+  {
+    "number": 1004,
+    "level": "Ashpit",
+    "creator": "Moonnix",
+    "ID": 150745159,
+    "difficulty": "Extreme Demon",
+    "rating": "Featured",
+    "userCoins": 0,
+    "estimatedTime": 103,
+    "objects": 29624,
+    "checkpoints": null,
+    "twop": false,
+    "primarySong": "Kill The Child",
+    "artist": "floorboardofficial",
+    "songID": 1022765,
+    "songs": 1,
+    "SFX": 24,
+    "rateDate": "01.12.2026"
   }
 ]

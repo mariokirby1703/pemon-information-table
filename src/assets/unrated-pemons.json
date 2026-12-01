@@ -6681,26 +6681,6 @@
   },
   {
     "number": 335,
-    "level": "Ashpit",
-    "creator": "Moonnix",
-    "ID": 150745159,
-    "difficulty": "Demon",
-    "rating": "Unrated",
-    "userCoins": 0,
-    "estimatedTime": 103,
-    "objects": 29624,
-    "checkpoints": null,
-    "twop": false,
-    "primarySong": "Kill The Child",
-    "artist": "floorboardofficial",
-    "songID": 1022765,
-    "songs": 1,
-    "SFX": 24,
-    "rateDate": "",
-    "firstSeen": "24.11.2026"
-  },
-  {
-    "number": 336,
     "level": "exhausted",
     "creator": "Crerro",
     "ID": 147227460,
@@ -6720,7 +6700,7 @@
     "firstSeen": "24.11.2026"
   },
   {
-    "number": 337,
+    "number": 336,
     "level": "JustMeAndMy10Clones",
     "creator": "Crerro",
     "ID": 149841394,
@@ -6740,7 +6720,7 @@
     "firstSeen": "24.11.2026"
   },
   {
-    "number": 338,
+    "number": 337,
     "level": "EEK           spider",
     "creator": "Crerro",
     "ID": 140561849,
@@ -6760,7 +6740,7 @@
     "firstSeen": "24.11.2026"
   },
   {
-    "number": 339,
+    "number": 338,
     "level": "MIND CONNECT",
     "creator": "Xepheron",
     "ID": 147186659,
@@ -6780,7 +6760,7 @@
     "firstSeen": "24.11.2026"
   },
   {
-    "number": 340,
+    "number": 339,
     "level": "Dualist Startpos 3",
     "creator": "hauntkami",
     "ID": 140761576,
@@ -6800,7 +6780,7 @@
     "firstSeen": "24.11.2026"
   },
   {
-    "number": 341,
+    "number": 340,
     "level": "The Resurgence",
     "creator": "Xepheron",
     "ID": 140564702,
@@ -6820,7 +6800,7 @@
     "firstSeen": "24.11.2026"
   },
   {
-    "number": 342,
+    "number": 341,
     "level": "Sydney Slopeboost",
     "creator": "GHHH",
     "ID": 133712767,
@@ -6840,7 +6820,7 @@
     "firstSeen": "24.11.2026"
   },
   {
-    "number": 343,
+    "number": 342,
     "level": "0NE",
     "creator": "MadisonYuko",
     "ID": 136763707,
@@ -6860,7 +6840,7 @@
     "firstSeen": "24.11.2026"
   },
   {
-    "number": 344,
+    "number": 343,
     "level": "Chaoz Noir",
     "creator": "JunchiX",
     "ID": 146297441,
@@ -6880,7 +6860,7 @@
     "firstSeen": "24.11.2026"
   },
   {
-    "number": 345,
+    "number": 344,
     "level": "emergency exit",
     "creator": "JuNiOr202",
     "ID": 119210737,
@@ -6900,7 +6880,7 @@
     "firstSeen": "25.11.2026"
   },
   {
-    "number": 346,
+    "number": 345,
     "level": "neverland",
     "creator": "JuNiOr202",
     "ID": 134124637,
@@ -6920,7 +6900,7 @@
     "firstSeen": "25.11.2026"
   },
   {
-    "number": 347,
+    "number": 346,
     "level": "FORCEBOX",
     "creator": "JuNiOr202",
     "ID": 151094341,
@@ -6940,7 +6920,7 @@
     "firstSeen": "25.11.2026"
   },
   {
-    "number": 348,
+    "number": 347,
     "level": "Kill The Panas",
     "creator": "Samamba",
     "ID": 99946198,
@@ -6960,7 +6940,7 @@
     "firstSeen": "25.11.2026"
   },
   {
-    "number": 349,
+    "number": 348,
     "level": "waking up again",
     "creator": "MaddyGMD",
     "ID": 129921223,
@@ -6980,7 +6960,7 @@
     "firstSeen": "25.11.2026"
   },
   {
-    "number": 350,
+    "number": 349,
     "level": "im tired",
     "creator": "MaddyGMD",
     "ID": 115455334,
@@ -7000,7 +6980,7 @@
     "firstSeen": "25.11.2026"
   },
   {
-    "number": 351,
+    "number": 350,
     "level": "Dismantle",
     "creator": "iIShadowIi",
     "ID": 139674168,
@@ -7020,7 +7000,7 @@
     "firstSeen": "25.11.2026"
   },
   {
-    "number": 352,
+    "number": 351,
     "level": "An Evening Hike",
     "creator": "ReJoi",
     "ID": 106675199,
@@ -7040,7 +7020,7 @@
     "firstSeen": "26.11.2026"
   },
   {
-    "number": 353,
+    "number": 352,
     "level": "Creeper Needle",
     "creator": "zibai",
     "ID": 152953189,
@@ -7060,7 +7040,7 @@
     "firstSeen": "26.11.2026"
   },
   {
-    "number": 354,
+    "number": 353,
     "level": "ItsMaybeNTE",
     "creator": "ItsNTE",
     "ID": 150860444,
@@ -7080,7 +7060,7 @@
     "firstSeen": "26.11.2026"
   },
   {
-    "number": 355,
+    "number": 354,
     "level": "DEPTH CRUSHER",
     "creator": "DolphDaOne",
     "ID": 140644571,
@@ -7100,7 +7080,7 @@
     "firstSeen": "26.11.2026"
   },
   {
-    "number": 356,
+    "number": 355,
     "level": "The Tower",
     "creator": "zibai",
     "ID": 146666291,
@@ -7120,7 +7100,7 @@
     "firstSeen": "26.11.2026"
   },
   {
-    "number": 357,
+    "number": 356,
     "level": "bossCUBED",
     "creator": "TheRealAceTAD",
     "ID": 147613298,
@@ -7140,7 +7120,7 @@
     "firstSeen": "27.11.2026"
   },
   {
-    "number": 358,
+    "number": 357,
     "level": "Project arrhythmia",
     "creator": "canteasy1",
     "ID": 100914520,
@@ -7160,7 +7140,7 @@
     "firstSeen": "28.11.2026"
   },
   {
-    "number": 359,
+    "number": 358,
     "level": "A Nameless Star",
     "creator": "MadisonYuko",
     "ID": 123574741,
@@ -7180,7 +7160,7 @@
     "firstSeen": "28.11.2026"
   },
   {
-    "number": 360,
+    "number": 359,
     "level": "Radiowamba",
     "creator": "FwoggieOnMobile",
     "ID": 144864728,
@@ -7200,7 +7180,7 @@
     "firstSeen": "29.11.2026"
   },
   {
-    "number": 361,
+    "number": 360,
     "level": "Love Story",
     "creator": "c1z",
     "ID": 136771166,
@@ -7220,7 +7200,7 @@
     "firstSeen": "29.11.2026"
   },
   {
-    "number": 362,
+    "number": 361,
     "level": "Iridescence",
     "creator": "Verrucaria",
     "ID": 150049412,
@@ -7240,7 +7220,7 @@
     "firstSeen": "29.11.2026"
   },
   {
-    "number": 363,
+    "number": 362,
     "level": "Climb to the Core",
     "creator": "BirdObsession",
     "ID": 140524731,
@@ -7260,7 +7240,7 @@
     "firstSeen": "29.11.2026"
   },
   {
-    "number": 364,
+    "number": 363,
     "level": "Fortuitous Orbs",
     "creator": "MysticComet",
     "ID": 141180053,
@@ -7280,7 +7260,7 @@
     "firstSeen": "29.11.2026"
   },
   {
-    "number": 365,
+    "number": 364,
     "level": "ErrorGamings 50",
     "creator": "ErrorGaming3144",
     "ID": 135134414,
@@ -7300,7 +7280,7 @@
     "firstSeen": "29.11.2026"
   },
   {
-    "number": 366,
+    "number": 365,
     "level": "Really Fun Trickshot",
     "creator": "CreatorCreepy",
     "ID": 153207888,
@@ -7320,7 +7300,7 @@
     "firstSeen": "29.11.2026"
   },
   {
-    "number": 367,
+    "number": 366,
     "level": "Out of Bounds",
     "creator": "MaddyGMD",
     "ID": 153197658,
@@ -7340,7 +7320,7 @@
     "firstSeen": "30.11.2026"
   },
   {
-    "number": 368,
+    "number": 367,
     "level": "All i need",
     "creator": "DrakXD109",
     "ID": 150031548,
@@ -7360,7 +7340,7 @@
     "firstSeen": "30.11.2026"
   },
   {
-    "number": 369,
+    "number": 368,
     "level": "I committed a crime ",
     "creator": "Xyraphella",
     "ID": 116238820,
@@ -7380,7 +7360,7 @@
     "firstSeen": "30.11.2026"
   },
   {
-    "number": 370,
+    "number": 369,
     "level": "Broken Elevator II",
     "creator": "gmdS0up",
     "ID": 108614832,
@@ -7400,7 +7380,7 @@
     "firstSeen": "30.11.2026"
   },
   {
-    "number": 371,
+    "number": 370,
     "level": "GRID unLOCK",
     "creator": "Crerro",
     "ID": 116220145,
@@ -7420,7 +7400,7 @@
     "firstSeen": "30.11.2026"
   },
   {
-    "number": 372,
+    "number": 371,
     "level": "Nothing You Want",
     "creator": "MaddyGMD",
     "ID": 105412604,
@@ -7440,7 +7420,7 @@
     "firstSeen": "30.11.2026"
   },
   {
-    "number": 373,
+    "number": 372,
     "level": "Bramble Scramble",
     "creator": "Crerro",
     "ID": 99126990,
@@ -7460,7 +7440,7 @@
     "firstSeen": "30.11.2026"
   },
   {
-    "number": 374,
+    "number": 373,
     "level": "live a little",
     "creator": "No ob",
     "ID": 112800205,
@@ -7480,7 +7460,7 @@
     "firstSeen": "30.11.2026"
   },
   {
-    "number": 375,
+    "number": 374,
     "level": "The Trials",
     "creator": "TJCurly",
     "ID": 99290318,
@@ -7500,7 +7480,7 @@
     "firstSeen": "30.11.2026"
   },
   {
-    "number": 376,
+    "number": 375,
     "level": "chromicide",
     "creator": "qalli",
     "ID": 104750628,
@@ -7520,7 +7500,7 @@
     "firstSeen": "30.11.2026"
   },
   {
-    "number": 377,
+    "number": 376,
     "level": "The Hike II",
     "creator": "Yellowwwww",
     "ID": 114189734,
@@ -7540,7 +7520,7 @@
     "firstSeen": "30.11.2026"
   },
   {
-    "number": 378,
+    "number": 377,
     "level": "The Semi Needle",
     "creator": "Semispace",
     "ID": 100431526,
@@ -7560,7 +7540,7 @@
     "firstSeen": "30.11.2026"
   },
   {
-    "number": 379,
+    "number": 378,
     "level": "Temple of Trials",
     "creator": "JameyJame",
     "ID": 98284013,
@@ -7580,7 +7560,7 @@
     "firstSeen": "30.11.2026"
   },
   {
-    "number": 380,
+    "number": 379,
     "level": "The  Flipside",
     "creator": "dudodo",
     "ID": 100945073,
@@ -7600,7 +7580,7 @@
     "firstSeen": "30.11.2026"
   },
   {
-    "number": 381,
+    "number": 380,
     "level": "soggy16",
     "creator": "MaddyGMD",
     "ID": 111493648,
@@ -7620,7 +7600,7 @@
     "firstSeen": "30.11.2026"
   },
   {
-    "number": 382,
+    "number": 381,
     "level": "robtop gets wet",
     "creator": "vortexxdasher",
     "ID": 108178053,
@@ -7640,7 +7620,7 @@
     "firstSeen": "30.11.2026"
   },
   {
-    "number": 383,
+    "number": 382,
     "level": "Trials and Error",
     "creator": "Csernx",
     "ID": 125990099,
