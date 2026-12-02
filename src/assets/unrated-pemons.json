@@ -7618,5 +7618,25 @@
     "SFX": 5,
     "rateDate": "",
     "firstSeen": "02.12.2026"
+  },
+  {
+    "number": 382,
+    "level": "Lay Down Your Burden",
+    "creator": "AndresDVF",
+    "ID": 153227475,
+    "difficulty": "Demon",
+    "rating": "Unrated",
+    "userCoins": 0,
+    "estimatedTime": 195,
+    "objects": 28337,
+    "checkpoints": null,
+    "twop": false,
+    "primarySong": "i can see you now",
+    "artist": "johnfn",
+    "songID": 591467,
+    "songs": 1,
+    "SFX": 17,
+    "rateDate": "",
+    "firstSeen": "02.12.2026"
   }
 ]
