@@ -7598,5 +7598,25 @@
     "SFX": 0,
     "rateDate": "",
     "firstSeen": "01.12.2026"
+  },
+  {
+    "number": 381,
+    "level": "random skill DX",
+    "creator": "paga2000",
+    "ID": 153343758,
+    "difficulty": "Demon",
+    "rating": "Unrated",
+    "userCoins": 0,
+    "estimatedTime": 43,
+    "objects": 31377,
+    "checkpoints": null,
+    "twop": false,
+    "primarySong": "Whirlwind",
+    "artist": "Jumper",
+    "songID": 589599,
+    "songs": 14,
+    "SFX": 5,
+    "rateDate": "",
+    "firstSeen": "02.12.2026"
   }
 ]
