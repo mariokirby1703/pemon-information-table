@@ -19074,5 +19074,43 @@
     "songs": 1,
     "SFX": 24,
     "rateDate": "01.12.2026"
+  },
+  {
+    "number": 1005,
+    "level": "Fortuitous Orbs",
+    "creator": "MysticComet",
+    "ID": 141180053,
+    "difficulty": "Medium Demon",
+    "rating": "Rated",
+    "userCoins": 3,
+    "estimatedTime": 161,
+    "objects": 20111,
+    "checkpoints": null,
+    "twop": false,
+    "primarySong": "WALKMAN",
+    "artist": "lukhash",
+    "songID": 862252,
+    "songs": 1,
+    "SFX": 19,
+    "rateDate": "02.12.2026"
+  },
+  {
+    "number": 1006,
+    "level": "forgotten helix",
+    "creator": "Enlightenment",
+    "ID": 143518435,
+    "difficulty": "Extreme Demon",
+    "rating": "Featured",
+    "userCoins": 0,
+    "estimatedTime": 881,
+    "objects": 65535,
+    "checkpoints": null,
+    "twop": false,
+    "primarySong": "Pulse Paradoxes",
+    "artist": "supermouk",
+    "songID": 1301534,
+    "songs": 1,
+    "SFX": 3,
+    "rateDate": "02.12.2026"
   }
 ]
