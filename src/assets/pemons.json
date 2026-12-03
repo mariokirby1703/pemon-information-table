@@ -18932,7 +18932,7 @@
     "rating": "Rated",
     "userCoins": 0,
     "estimatedTime": 150,
-    "objects": 49542,
+    "objects": 49580,
     "checkpoints": null,
     "twop": false,
     "primarySong": "Supernatural",
@@ -19112,5 +19112,24 @@
     "songs": 1,
     "SFX": 19,
     "rateDate": "02.12.2026"
+  },
+  {
+    "number": 1007,
+    "level": "UnfunnyIcejumpStagE",
+    "creator": "stanstanmansan",
+    "ID": 147437158,
+    "difficulty": "Extreme Demon",
+    "rating": "Featured",
+    "userCoins": 0,
+    "estimatedTime": 404,
+    "objects": 65535,
+    "checkpoints": null,
+    "twop": false,
+    "primarySong": "Frozen Terrain",
+    "artist": "DarkGod666",
+    "songID": 998983,
+    "songs": 4,
+    "SFX": 110,
+    "rateDate": "03.12.2026"
   }
 ]
