@@ -7678,5 +7678,25 @@
     "SFX": 0,
     "rateDate": "",
     "firstSeen": "03.12.2026"
+  },
+  {
+    "number": 385,
+    "level": "valencina",
+    "creator": "Pyeongin",
+    "ID": 150757194,
+    "difficulty": "Demon",
+    "rating": "Unrated",
+    "userCoins": 3,
+    "estimatedTime": 158,
+    "objects": 29381,
+    "checkpoints": null,
+    "twop": true,
+    "primarySong": "No Signal",
+    "artist": "SwogiX",
+    "songID": 1628726,
+    "songs": 1,
+    "SFX": 49,
+    "rateDate": "",
+    "firstSeen": "05.12.2026"
   }
 ]
