@@ -7698,5 +7698,25 @@
     "SFX": 49,
     "rateDate": "",
     "firstSeen": "05.12.2026"
+  },
+  {
+    "number": 386,
+    "level": "Inane Pemon",
+    "creator": "Ffreezy",
+    "ID": 153235053,
+    "difficulty": "Demon",
+    "rating": "Unrated",
+    "userCoins": 1,
+    "estimatedTime": 68,
+    "objects": 12646,
+    "checkpoints": null,
+    "twop": false,
+    "primarySong": "Brainzap",
+    "artist": "Kingbastard",
+    "songID": 929914,
+    "songs": 1,
+    "SFX": 1,
+    "rateDate": "",
+    "firstSeen": "06.12.2026"
   }
 ]
