@@ -7758,5 +7758,25 @@
     "SFX": 50,
     "rateDate": "",
     "firstSeen": "07.12.2026"
+  },
+  {
+    "number": 389,
+    "level": "Pyramid Breaker",
+    "creator": "Arcadiac",
+    "ID": 153235159,
+    "difficulty": "Demon",
+    "rating": "Unrated",
+    "userCoins": 0,
+    "estimatedTime": 135,
+    "objects": 13338,
+    "checkpoints": null,
+    "twop": false,
+    "primarySong": "Tangier",
+    "artist": "tangermusic",
+    "songID": 1239654,
+    "songs": 1,
+    "SFX": 10,
+    "rateDate": "",
+    "firstSeen": "07.12.2026"
   }
 ]
