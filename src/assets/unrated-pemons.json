@@ -7878,5 +7878,25 @@
     "SFX": 8,
     "rateDate": "",
     "firstSeen": "08.12.2026"
+  },
+  {
+    "number": 395,
+    "level": "This Side Up",
+    "creator": "Beartour",
+    "ID": 146946301,
+    "difficulty": "Demon",
+    "rating": "Unrated",
+    "userCoins": 3,
+    "estimatedTime": 608,
+    "objects": 16993,
+    "checkpoints": null,
+    "twop": false,
+    "primarySong": "WALKMAN",
+    "artist": "lukhash",
+    "songID": 862252,
+    "songs": 3,
+    "SFX": 18,
+    "rateDate": "",
+    "firstSeen": "08.12.2026"
   }
 ]
