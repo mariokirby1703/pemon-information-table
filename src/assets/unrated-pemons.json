@@ -8158,5 +8158,25 @@
     "SFX": 2,
     "rateDate": "",
     "firstSeen": "09.12.2026"
+  },
+  {
+    "number": 409,
+    "level": "Mossfall",
+    "creator": "Mossripper",
+    "ID": 153252257,
+    "difficulty": "Demon",
+    "rating": "Unrated",
+    "userCoins": 1,
+    "estimatedTime": 209,
+    "objects": 15394,
+    "checkpoints": null,
+    "twop": false,
+    "primarySong": "Deserted Dwellings",
+    "artist": "Daniel Carl",
+    "songID": 10012731,
+    "songs": 2,
+    "SFX": 34,
+    "rateDate": "",
+    "firstSeen": "11.12.2026"
   }
 ]
