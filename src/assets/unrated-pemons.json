@@ -8178,5 +8178,25 @@
     "SFX": 34,
     "rateDate": "",
     "firstSeen": "11.12.2026"
+  },
+  {
+    "number": 410,
+    "level": "BABA",
+    "creator": "YonabiGD",
+    "ID": 138519462,
+    "difficulty": "Demon",
+    "rating": "Unrated",
+    "userCoins": 1,
+    "estimatedTime": 244,
+    "objects": 7879,
+    "checkpoints": null,
+    "twop": false,
+    "primarySong": "~:Starlight Promenade:~",
+    "artist": "lchavasse",
+    "songID": 1116050,
+    "songs": 1,
+    "SFX": 8,
+    "rateDate": "",
+    "firstSeen": "12.12.2026"
   }
 ]
