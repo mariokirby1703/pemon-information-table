@@ -21,8 +21,36 @@ class SyncTests(unittest.TestCase):
                      self.discovery_page(2, 3), self.discovery_page(3, 4), Mock(text="-1")]
         with patch.object(sync.builder, "_post", side_effect=responses) as post:
             result = sync.discover(True)
-        self.assertEqual(set(result), {"1", "2", "3", "4"})
+        self.assertEqual(list(result), ["1", "2", "3", "4"])
+        self.assertTrue(all(call.kwargs["data"]["type"] == "11" for call in post.call_args_list))
         self.assertEqual(post.call_count, 5)
+
+    def test_awarded_order_not_upload_id(self):
+        newest_first = {"145351655": None, "150214706": None,
+                        "153579948": None, "145511061": None, "153134994": None,
+                        "42": None}
+        self.assertEqual(sync.insert_awarded_ids(["42"], newest_first),
+                         ["42", "153134994", "145511061", "153579948",
+                          "150214706", "145351655"])
+
+    def test_insert_previously_missed_rating_and_keep_older_history(self):
+        self.assertEqual(sync.insert_awarded_ids(["99", "50", "30"],
+                         {"10": None, "30": None, "20": None, "50": None}),
+                         ["99", "50", "20", "30", "10"])
+
+    def test_promotion_order_requires_awarded_evidence(self):
+        with self.assertRaisesRegex(RuntimeError, "missing from Awarded"):
+            sync.insert_awarded_ids(["1"], {"1": None}, ["2"])
+        self.assertEqual(sync.insert_awarded_ids(["1"], {"7": None, "4": None, "1": None},
+                                                ["7", "4"]), ["1", "4", "7"])
+
+    def test_renumber_updates_existing_entries_without_download(self):
+        by_id = {"5": {"ID": 5, "number": 1, "rateDate": "old"},
+                 "2": {"ID": 2, "number": 2, "rateDate": "new"}}
+        self.assertEqual(sync.renumber_rated(["2", "5"], by_id),
+                         [{"ID": 2, "number": 1, "rateDate": "new"},
+                          {"ID": 5, "number": 2, "rateDate": "old"}])
+        self.assertEqual(by_id["5"]["number"], 1)
 
     def test_discovery_rejects_stuck_pagination(self):
         with patch.object(sync.builder, "_post", return_value=self.discovery_page(1, 2)) as post:
@@ -261,7 +289,8 @@ class SyncTests(unittest.TestCase):
                 self.assertEqual(json.loads((root / "unrated-pemons.json").read_text())[0]["ID"], 100)
                 download.return_value = dict(kv, **{"17": "1", "18": "10"})
                 metadata.return_value = dict(fresh, difficulty="Hard Demon", rating="Rated")
-                sync.sync_datasets(0, full=True, dataset="unrated")
+                with patch.object(sync, "discover", side_effect=lambda *a, **kw: {} if kw.get("hyped") else {"100": "rated"}):
+                    sync.sync_datasets(0, full=True, dataset="unrated")
                 self.assertEqual(rated_ids.read_text(), "100\n")
                 self.assertEqual(manual_ids.read_text(), "")
                 self.assertEqual(json.loads((root / "unrated-pemons.json").read_text()), [])

@@ -207,3 +207,14 @@ recurring subscription to the list. To run immediately:
 git pull
 .\.sync-state\venv\Scripts\python.exe scripts/run_daily_sync.py --force --unrated-only
 ```
+
+### Rated Pemon ordering
+
+Rated discovery uses the official Awarded search (type 11), newest first.
+Newly discovered levels are inserted in chronological Awarded order, never
+sorted by upload ID. Existing historical numbering is preserved except
+when a previously missed level must be inserted before a newer known level.
+The TXT and JSON numbers are recalculated together. Unrated-only promotions
+use the same Awarded ordering; if the new level is not yet visible in the
+Awarded feed, the sync retains its checkpoint and retries rather than
+guessing a position. Existing rateDate values are preserved.

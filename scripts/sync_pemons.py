@@ -102,7 +102,7 @@ def discover(full=False, hyped=False):
         print(f"Reading {'hyped unrated' if hyped else 'rated'} platformer demon list, page {page + 1}...", flush=True)
         response = builder._post(
             f"{builder.BASE}/getGJLevels21.php",
-            data={"secret": builder.SECRET, "type": "31" if hyped else ("0" if full else "11"),
+            data={"secret": builder.SECRET, "type": "31" if hyped else "11",
                   "str": "", "diff": "-2", "len": "5",
                   **({"noStar": "1", "hypeSecret": "1"} if hyped else {"star": "1"}),
                   "page": str(page), "gameVersion": "22", "binaryVersion": "51" if hyped else "45"},
@@ -143,7 +143,8 @@ def discover(full=False, hyped=False):
                 if row.get("15") == "5":
                     found[row["1"]] = raw
             elif row.get("15") == "5" and row.get("17") == "1" and int(row.get("18") or 0) == 10:
-                found[row["1"]] = raw
+                # Awarded is newest first. Keep the first occurrence across overlapping pages.
+                found.setdefault(row["1"], raw)
         if hyped:
             # Use explicit page information when provided, rather than requesting
             # one extra page that may return an ambiguous -1.
@@ -164,6 +165,39 @@ def discover(full=False, hyped=False):
     return found
 
 
+def insert_awarded_ids(existing_ids, awarded, candidates=None):
+    """Insert new IDs in oldest-to-newest Awarded order, preserving existing IDs.
+
+    If a previously missed rating is discovered, place it before its next
+    newer known level rather than blindly appending it at the end.
+    """
+    known = set(existing_ids)
+    pending = set(awarded) - known if candidates is None else set(candidates) - known
+    missing = pending - set(awarded)
+    if missing:
+        raise RuntimeError("Newly rated levels missing from Awarded; retry rather than guessing their order: "
+                           + ", ".join(sorted(missing)))
+    before = {}
+    next_newer = None
+    for level_id in awarded:  # newest first
+        if level_id in known:
+            next_newer = level_id
+        elif level_id in pending:
+            before.setdefault(next_newer, []).append(level_id)
+    ordered = []
+    for level_id in existing_ids:
+        ordered.extend(reversed(before.get(level_id, [])))
+        ordered.append(level_id)
+    ordered.extend(reversed(before.get(None, [])))
+    return ordered
+
+
+def renumber_rated(ids, by_id):
+    """Keep TXT position and JSON number identical even for unchanged entries."""
+    return [dict(by_id[level_id], number=number)
+            for number, level_id in enumerate(ids, 1) if level_id in by_id]
+
+
 def sync(batch_size=20):
     existing = builder.load_existing_data(builder.OUTPUT_FILE)
     by_id = {str(entry["ID"]): entry for entry in existing}
@@ -172,8 +206,9 @@ def sync(batch_size=20):
         raise ValueError("pemon_ids.txt contains invalid IDs")
     ids.extend(value for value in by_id if value not in ids)
     discovered = discover(True)
-    new_ids = sorted(set(discovered) - set(ids), key=int)
-    ids.extend(new_ids)
+    known = set(ids)
+    ids = insert_awarded_ids(ids, discovered)
+    new_ids = [value for value in ids if value not in known]
     state = json.loads(STATE.read_text()) if STATE.exists() else {}
     batch, next_level_id = refresh_batch(ids, state, batch_size)
     fingerprints = {}
@@ -258,7 +293,7 @@ def sync(batch_size=20):
                   f"{entry.get('creator', '')!r} -> {name!r}", flush=True)
             by_id[level_id] = {**entry, "creator": name}
             renamed += 1
-    result = sorted(by_id.values(), key=lambda entry: entry["number"])
+    result = renumber_rated(ids, by_id)
     if result != existing:
         builder.save_data(builder.OUTPUT_FILE, result)
     id_text = "\n".join(ids) + "\n"
@@ -451,18 +486,17 @@ def publish_promotions(promotions):
     if any(not value.isdigit() for value in ids):
         raise ValueError("pemon_ids.txt contains invalid IDs")
     ids.extend(value for value in by_id if value not in ids)
-    added = 0
-    for level_id, entry in promotions.items():
-        if level_id not in ids:
-            ids.append(level_id)
-        if level_id in by_id:
-            # The normal rated scan may already have inserted this level.
-            # Keep the rated record and its assigned number/date.
-            continue
-        by_id[level_id] = {**entry, "number": ids.index(level_id) + 1}
-        added += 1
-    if added:
-        builder.save_data(builder.OUTPUT_FILE, sorted(by_id.values(), key=lambda entry: entry["number"]))
+    pending = {level_id: entry for level_id, entry in promotions.items()
+               if level_id not in by_id}
+    if not pending:
+        return
+    if set(pending) - set(ids):
+        # Unrated-only runs can discover multiple promotions in arbitrary
+        # tracking order. Obtain the actual Awarded order before publishing.
+        ids = insert_awarded_ids(ids, discover(True), pending)
+    by_id.update(pending)
+    added = len(pending)
+    builder.save_data(builder.OUTPUT_FILE, renumber_rated(ids, by_id))
     id_text = "".join(f"{level_id}\n" for level_id in ids)
     if builder.INPUT_FILE.read_text(encoding="utf-8") != id_text:
         builder.INPUT_FILE.write_text(id_text, encoding="utf-8")
