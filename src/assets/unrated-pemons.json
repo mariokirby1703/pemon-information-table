@@ -6921,26 +6921,6 @@
   },
   {
     "number": 347,
-    "level": "An Evening Hike",
-    "creator": "ReJoi",
-    "ID": 106675199,
-    "difficulty": "Demon",
-    "rating": "Unrated",
-    "userCoins": 0,
-    "estimatedTime": 112,
-    "objects": 7999,
-    "checkpoints": null,
-    "twop": false,
-    "primarySong": "Serotonin Syndrome",
-    "artist": "DJ-Zyzyx",
-    "songID": 1092050,
-    "songs": 1,
-    "SFX": 8,
-    "rateDate": "",
-    "firstSeen": "26.11.2026"
-  },
-  {
-    "number": 348,
     "level": "Creeper Needle",
     "creator": "zibai",
     "ID": 152953189,
@@ -6960,7 +6940,7 @@
     "firstSeen": "26.11.2026"
   },
   {
-    "number": 349,
+    "number": 348,
     "level": "ItsMaybeNTE",
     "creator": "ItsNTE",
     "ID": 150860444,
@@ -6980,7 +6960,7 @@
     "firstSeen": "26.11.2026"
   },
   {
-    "number": 350,
+    "number": 349,
     "level": "DEPTH CRUSHER",
     "creator": "DolphDaOne",
     "ID": 140644571,
@@ -7000,7 +6980,7 @@
     "firstSeen": "26.11.2026"
   },
   {
-    "number": 351,
+    "number": 350,
     "level": "The Tower",
     "creator": "zibai",
     "ID": 146666291,
@@ -7020,7 +7000,7 @@
     "firstSeen": "26.11.2026"
   },
   {
-    "number": 352,
+    "number": 351,
     "level": "bossCUBED",
     "creator": "TheRealAceTAD",
     "ID": 147613298,
@@ -7040,7 +7020,7 @@
     "firstSeen": "27.11.2026"
   },
   {
-    "number": 353,
+    "number": 352,
     "level": "Project arrhythmia",
     "creator": "canteasy1",
     "ID": 100914520,
@@ -7060,7 +7040,7 @@
     "firstSeen": "28.11.2026"
   },
   {
-    "number": 354,
+    "number": 353,
     "level": "A Nameless Star",
     "creator": "MadisonYuko",
     "ID": 123574741,
@@ -7080,7 +7060,7 @@
     "firstSeen": "28.11.2026"
   },
   {
-    "number": 355,
+    "number": 354,
     "level": "Radiowamba",
     "creator": "FwoggieOnMobile",
     "ID": 144864728,
@@ -7100,7 +7080,7 @@
     "firstSeen": "29.11.2026"
   },
   {
-    "number": 356,
+    "number": 355,
     "level": "Love Story",
     "creator": "c1z",
     "ID": 136771166,
@@ -7120,7 +7100,7 @@
     "firstSeen": "29.11.2026"
   },
   {
-    "number": 357,
+    "number": 356,
     "level": "Iridescence",
     "creator": "Verrucaria",
     "ID": 150049412,
@@ -7140,7 +7120,7 @@
     "firstSeen": "29.11.2026"
   },
   {
-    "number": 358,
+    "number": 357,
     "level": "Climb to the Core",
     "creator": "BirdObsession",
     "ID": 140524731,
@@ -7160,7 +7140,7 @@
     "firstSeen": "29.11.2026"
   },
   {
-    "number": 359,
+    "number": 358,
     "level": "ErrorGamings 50",
     "creator": "ErrorGaming3144",
     "ID": 135134414,
@@ -7180,7 +7160,7 @@
     "firstSeen": "29.11.2026"
   },
   {
-    "number": 360,
+    "number": 359,
     "level": "Really Fun Trickshot",
     "creator": "CreatorCreepy",
     "ID": 153207888,
@@ -7200,7 +7180,7 @@
     "firstSeen": "29.11.2026"
   },
   {
-    "number": 361,
+    "number": 360,
     "level": "Out of Bounds",
     "creator": "MaddyGMD",
     "ID": 153197658,
@@ -7220,7 +7200,7 @@
     "firstSeen": "30.11.2026"
   },
   {
-    "number": 362,
+    "number": 361,
     "level": "All i need",
     "creator": "DrakXD109",
     "ID": 150031548,
@@ -7240,7 +7220,7 @@
     "firstSeen": "30.11.2026"
   },
   {
-    "number": 363,
+    "number": 362,
     "level": "I committed a crime ",
     "creator": "Xyraphella",
     "ID": 116238820,
@@ -7260,7 +7240,7 @@
     "firstSeen": "30.11.2026"
   },
   {
-    "number": 364,
+    "number": 363,
     "level": "Broken Elevator II",
     "creator": "gmdS0up",
     "ID": 108614832,
@@ -7280,7 +7260,7 @@
     "firstSeen": "30.11.2026"
   },
   {
-    "number": 365,
+    "number": 364,
     "level": "GRID unLOCK",
     "creator": "Crerro",
     "ID": 116220145,
@@ -7300,7 +7280,7 @@
     "firstSeen": "30.11.2026"
   },
   {
-    "number": 366,
+    "number": 365,
     "level": "Nothing You Want",
     "creator": "MaddyGMD",
     "ID": 105412604,
@@ -7320,7 +7300,7 @@
     "firstSeen": "30.11.2026"
   },
   {
-    "number": 367,
+    "number": 366,
     "level": "Bramble Scramble",
     "creator": "Crerro",
     "ID": 99126990,
@@ -7340,7 +7320,7 @@
     "firstSeen": "30.11.2026"
   },
   {
-    "number": 368,
+    "number": 367,
     "level": "live a little",
     "creator": "No ob",
     "ID": 112800205,
@@ -7360,7 +7340,7 @@
     "firstSeen": "30.11.2026"
   },
   {
-    "number": 369,
+    "number": 368,
     "level": "The Trials",
     "creator": "TJCurly",
     "ID": 99290318,
@@ -7380,7 +7360,7 @@
     "firstSeen": "30.11.2026"
   },
   {
-    "number": 370,
+    "number": 369,
     "level": "chromicide",
     "creator": "qalli",
     "ID": 104750628,
@@ -7400,7 +7380,7 @@
     "firstSeen": "30.11.2026"
   },
   {
-    "number": 371,
+    "number": 370,
     "level": "The Hike II",
     "creator": "Yellowwwww",
     "ID": 114189734,
@@ -7420,7 +7400,7 @@
     "firstSeen": "30.11.2026"
   },
   {
-    "number": 372,
+    "number": 371,
     "level": "The Semi Needle",
     "creator": "Semispace",
     "ID": 100431526,
@@ -7440,7 +7420,7 @@
     "firstSeen": "30.11.2026"
   },
   {
-    "number": 373,
+    "number": 372,
     "level": "Temple of Trials",
     "creator": "JameyJame",
     "ID": 98284013,
@@ -7460,7 +7440,7 @@
     "firstSeen": "30.11.2026"
   },
   {
-    "number": 374,
+    "number": 373,
     "level": "The  Flipside",
     "creator": "dudodo",
     "ID": 100945073,
@@ -7480,7 +7460,7 @@
     "firstSeen": "30.11.2026"
   },
   {
-    "number": 375,
+    "number": 374,
     "level": "soggy16",
     "creator": "MaddyGMD",
     "ID": 111493648,
@@ -7500,7 +7480,7 @@
     "firstSeen": "30.11.2026"
   },
   {
-    "number": 376,
+    "number": 375,
     "level": "robtop gets wet",
     "creator": "vortexxdasher",
     "ID": 108178053,
@@ -7520,7 +7500,7 @@
     "firstSeen": "30.11.2026"
   },
   {
-    "number": 377,
+    "number": 376,
     "level": "Trials and Error",
     "creator": "Csernx",
     "ID": 125990099,
@@ -7540,7 +7520,7 @@
     "firstSeen": "01.12.2026"
   },
   {
-    "number": 378,
+    "number": 377,
     "level": "random skill DX",
     "creator": "paga2000",
     "ID": 153343758,
@@ -7560,7 +7540,7 @@
     "firstSeen": "02.12.2026"
   },
   {
-    "number": 379,
+    "number": 378,
     "level": "Lay Down Your Burden",
     "creator": "AndresDVF",
     "ID": 153227475,
@@ -7580,7 +7560,7 @@
     "firstSeen": "02.12.2026"
   },
   {
-    "number": 380,
+    "number": 379,
     "level": "Versus Sans",
     "creator": "Kalash99Kpc",
     "ID": 145625976,
@@ -7600,7 +7580,7 @@
     "firstSeen": "03.12.2026"
   },
   {
-    "number": 381,
+    "number": 380,
     "level": "Horsies",
     "creator": "Bemq",
     "ID": 152816331,
@@ -7620,7 +7600,7 @@
     "firstSeen": "03.12.2026"
   },
   {
-    "number": 382,
+    "number": 381,
     "level": "let down",
     "creator": "perpori",
     "ID": 130973577,
@@ -7640,7 +7620,7 @@
     "firstSeen": "03.12.2026"
   },
   {
-    "number": 383,
+    "number": 382,
     "level": "valencina",
     "creator": "Pyeongin",
     "ID": 150757194,
@@ -7660,7 +7640,7 @@
     "firstSeen": "05.12.2026"
   },
   {
-    "number": 384,
+    "number": 383,
     "level": "Inane Pemon",
     "creator": "Ffreezy",
     "ID": 153235053,
@@ -7680,7 +7660,7 @@
     "firstSeen": "06.12.2026"
   },
   {
-    "number": 385,
+    "number": 384,
     "level": "100 Challenge",
     "creator": "paga2000",
     "ID": 153611319,
@@ -7700,7 +7680,7 @@
     "firstSeen": "07.12.2026"
   },
   {
-    "number": 386,
+    "number": 385,
     "level": "Wending Tide",
     "creator": "Zacbanette",
     "ID": 153606883,
@@ -7720,7 +7700,7 @@
     "firstSeen": "07.12.2026"
   },
   {
-    "number": 387,
+    "number": 386,
     "level": "Pyramid Breaker",
     "creator": "Arcadiac",
     "ID": 153235159,
@@ -7740,7 +7720,7 @@
     "firstSeen": "07.12.2026"
   },
   {
-    "number": 388,
+    "number": 387,
     "level": "Tile Former",
     "creator": "Jeyzor",
     "ID": 152891723,
@@ -7760,7 +7740,7 @@
     "firstSeen": "07.12.2026"
   },
   {
-    "number": 389,
+    "number": 388,
     "level": "imPALE",
     "creator": "atpx8",
     "ID": 153266737,
@@ -7780,7 +7760,7 @@
     "firstSeen": "08.12.2026"
   },
   {
-    "number": 390,
+    "number": 389,
     "level": "Arrow Puzzle 3D",
     "creator": "WKGames",
     "ID": 147260779,
@@ -7800,7 +7780,7 @@
     "firstSeen": "08.12.2026"
   },
   {
-    "number": 391,
+    "number": 390,
     "level": "CELLUD",
     "creator": "Laayte",
     "ID": 133008159,
@@ -7820,7 +7800,7 @@
     "firstSeen": "08.12.2026"
   },
   {
-    "number": 392,
+    "number": 391,
     "level": "Stonehenge",
     "creator": "ThiKn",
     "ID": 153653803,
@@ -7840,7 +7820,7 @@
     "firstSeen": "08.12.2026"
   },
   {
-    "number": 393,
+    "number": 392,
     "level": "This Side Up",
     "creator": "Beartour",
     "ID": 146946301,
@@ -7860,7 +7840,7 @@
     "firstSeen": "08.12.2026"
   },
   {
-    "number": 394,
+    "number": 393,
     "level": "LARPFORMER",
     "creator": "spycold",
     "ID": 153481867,
@@ -7880,7 +7860,7 @@
     "firstSeen": "09.12.2026"
   },
   {
-    "number": 395,
+    "number": 394,
     "level": "armageddon",
     "creator": "2ItalianCats",
     "ID": 153461757,
@@ -7900,7 +7880,7 @@
     "firstSeen": "09.12.2026"
   },
   {
-    "number": 396,
+    "number": 395,
     "level": "orbpad go ZOOM",
     "creator": "2ItalianCats",
     "ID": 144055344,
@@ -7920,7 +7900,7 @@
     "firstSeen": "09.12.2026"
   },
   {
-    "number": 397,
+    "number": 396,
     "level": "NAVAL CRUSHER",
     "creator": "YoStarYeahya",
     "ID": 140627769,
@@ -7940,7 +7920,7 @@
     "firstSeen": "09.12.2026"
   },
   {
-    "number": 398,
+    "number": 397,
     "level": "FrostBurn II",
     "creator": "Antman0426",
     "ID": 150976685,
@@ -7960,7 +7940,7 @@
     "firstSeen": "09.12.2026"
   },
   {
-    "number": 399,
+    "number": 398,
     "level": "3 Hit Wonder",
     "creator": "ReJoi",
     "ID": 142386630,
@@ -7980,7 +7960,7 @@
     "firstSeen": "09.12.2026"
   },
   {
-    "number": 400,
+    "number": 399,
     "level": "METALHEADS",
     "creator": "SeMenteGD",
     "ID": 153267425,
@@ -8000,7 +7980,7 @@
     "firstSeen": "09.12.2026"
   },
   {
-    "number": 401,
+    "number": 400,
     "level": "Walter Kaizo",
     "creator": "walter22gd",
     "ID": 149059158,
@@ -8020,7 +8000,7 @@
     "firstSeen": "09.12.2026"
   },
   {
-    "number": 402,
+    "number": 401,
     "level": "Sedulous",
     "creator": "Romlekt",
     "ID": 111126817,
@@ -8040,7 +8020,7 @@
     "firstSeen": "09.12.2026"
   },
   {
-    "number": 403,
+    "number": 402,
     "level": "the impossible kid",
     "creator": "froztbytegd",
     "ID": 139327648,
@@ -8060,7 +8040,7 @@
     "firstSeen": "09.12.2026"
   },
   {
-    "number": 404,
+    "number": 403,
     "level": "Mossfall",
     "creator": "Mossripper",
     "ID": 153252257,
@@ -8080,7 +8060,7 @@
     "firstSeen": "11.12.2026"
   },
   {
-    "number": 405,
+    "number": 404,
     "level": "BABA",
     "creator": "YonabiGD",
     "ID": 138519462,
@@ -8100,7 +8080,7 @@
     "firstSeen": "12.12.2026"
   },
   {
-    "number": 406,
+    "number": 405,
     "level": "Yuh Huh",
     "creator": "Laayte",
     "ID": 153891741,
@@ -8120,27 +8100,7 @@
     "firstSeen": "13.12.2026"
   },
   {
-    "number": 407,
-    "level": "Xeevix",
-    "creator": "maween",
-    "ID": 147502321,
-    "difficulty": "Demon",
-    "rating": "Unrated",
-    "userCoins": 0,
-    "estimatedTime": 667,
-    "objects": 40442,
-    "checkpoints": null,
-    "twop": true,
-    "primarySong": "Mechanical Battle Phase 1",
-    "artist": "Brooklyn Game Audio",
-    "songID": 10005566,
-    "songs": 3,
-    "SFX": 55,
-    "rateDate": "",
-    "firstSeen": "13.12.2026"
-  },
-  {
-    "number": 408,
+    "number": 406,
     "level": "Maze of Dread",
     "creator": "LeadDash51",
     "ID": 153872015,
@@ -8160,7 +8120,7 @@
     "firstSeen": "13.12.2026"
   },
   {
-    "number": 409,
+    "number": 407,
     "level": "Cyber Tower",
     "creator": "Kravli",
     "ID": 146736041,
@@ -8180,7 +8140,7 @@
     "firstSeen": "14.12.2026"
   },
   {
-    "number": 410,
+    "number": 408,
     "level": "Song for the Masses",
     "creator": "LordOfDamnation",
     "ID": 152007440,
@@ -8200,7 +8160,7 @@
     "firstSeen": "14.12.2026"
   },
   {
-    "number": 411,
+    "number": 409,
     "level": "Avenge Your Son",
     "creator": "Velvet222",
     "ID": 153971029,
@@ -8220,7 +8180,7 @@
     "firstSeen": "15.12.2026"
   },
   {
-    "number": 412,
+    "number": 410,
     "level": "Deep Dive",
     "creator": "Veznore",
     "ID": 152119373,
@@ -8240,7 +8200,7 @@
     "firstSeen": "15.12.2026"
   },
   {
-    "number": 413,
+    "number": 411,
     "level": "C A T",
     "creator": "Ihatemyselfs",
     "ID": 149555817,
@@ -8260,7 +8220,7 @@
     "firstSeen": "15.12.2026"
   },
   {
-    "number": 414,
+    "number": 412,
     "level": "AFunNightWithFloppy",
     "creator": "LeDuck42",
     "ID": 134181084,
@@ -8280,7 +8240,7 @@
     "firstSeen": "16.12.2026"
   },
   {
-    "number": 415,
+    "number": 413,
     "level": "space race",
     "creator": "nico27z",
     "ID": 146767524,
@@ -8296,6 +8256,46 @@
     "songID": 996817,
     "songs": 2,
     "SFX": 0,
+    "rateDate": "",
+    "firstSeen": "16.12.2026"
+  },
+  {
+    "number": 414,
+    "level": "Dont Drown",
+    "creator": "GingusGongus",
+    "ID": 147042313,
+    "difficulty": "Demon",
+    "rating": "Unrated",
+    "userCoins": 3,
+    "estimatedTime": 398,
+    "objects": 7739,
+    "checkpoints": null,
+    "twop": false,
+    "primarySong": "A Puzzling Challenge",
+    "artist": "Strikecast",
+    "songID": 10001513,
+    "songs": 2,
+    "SFX": 23,
+    "rateDate": "",
+    "firstSeen": "16.12.2026"
+  },
+  {
+    "number": 415,
+    "level": "Daniela",
+    "creator": "procurador",
+    "ID": 139519326,
+    "difficulty": "Demon",
+    "rating": "Unrated",
+    "userCoins": 0,
+    "estimatedTime": 66,
+    "objects": 6600,
+    "checkpoints": null,
+    "twop": false,
+    "primarySong": "another cookie",
+    "artist": "Zooloo75",
+    "songID": 755193,
+    "songs": 1,
+    "SFX": 4,
     "rateDate": "",
     "firstSeen": "16.12.2026"
   }
