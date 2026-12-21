@@ -7721,26 +7721,6 @@
   },
   {
     "number": 387,
-    "level": "Tile Former",
-    "creator": "Jeyzor",
-    "ID": 152891723,
-    "difficulty": "Demon",
-    "rating": "Unrated",
-    "userCoins": 0,
-    "estimatedTime": 86,
-    "objects": 26092,
-    "checkpoints": null,
-    "twop": true,
-    "primarySong": "Two-Toned Lullaby (Tile Former)",
-    "artist": "GmdTakasaki",
-    "songID": 1650027,
-    "songs": 1,
-    "SFX": 7,
-    "rateDate": "",
-    "firstSeen": "07.12.2026"
-  },
-  {
-    "number": 388,
     "level": "imPALE",
     "creator": "atpx8",
     "ID": 153266737,
@@ -7760,7 +7740,7 @@
     "firstSeen": "08.12.2026"
   },
   {
-    "number": 389,
+    "number": 388,
     "level": "Arrow Puzzle 3D",
     "creator": "WKGames",
     "ID": 147260779,
@@ -7780,7 +7760,7 @@
     "firstSeen": "08.12.2026"
   },
   {
-    "number": 390,
+    "number": 389,
     "level": "CELLUD",
     "creator": "Laayte",
     "ID": 133008159,
@@ -7800,7 +7780,7 @@
     "firstSeen": "08.12.2026"
   },
   {
-    "number": 391,
+    "number": 390,
     "level": "Stonehenge",
     "creator": "ThiKn",
     "ID": 153653803,
@@ -7820,7 +7800,7 @@
     "firstSeen": "08.12.2026"
   },
   {
-    "number": 392,
+    "number": 391,
     "level": "This Side Up",
     "creator": "Beartour",
     "ID": 146946301,
@@ -7840,7 +7820,7 @@
     "firstSeen": "08.12.2026"
   },
   {
-    "number": 393,
+    "number": 392,
     "level": "LARPFORMER",
     "creator": "spycold",
     "ID": 153481867,
@@ -7860,7 +7840,7 @@
     "firstSeen": "09.12.2026"
   },
   {
-    "number": 394,
+    "number": 393,
     "level": "armageddon",
     "creator": "2ItalianCats",
     "ID": 153461757,
@@ -7880,7 +7860,7 @@
     "firstSeen": "09.12.2026"
   },
   {
-    "number": 395,
+    "number": 394,
     "level": "orbpad go ZOOM",
     "creator": "2ItalianCats",
     "ID": 144055344,
@@ -7900,7 +7880,7 @@
     "firstSeen": "09.12.2026"
   },
   {
-    "number": 396,
+    "number": 395,
     "level": "NAVAL CRUSHER",
     "creator": "YoStarYeahya",
     "ID": 140627769,
@@ -7920,7 +7900,7 @@
     "firstSeen": "09.12.2026"
   },
   {
-    "number": 397,
+    "number": 396,
     "level": "FrostBurn II",
     "creator": "Antman0426",
     "ID": 150976685,
@@ -7940,7 +7920,7 @@
     "firstSeen": "09.12.2026"
   },
   {
-    "number": 398,
+    "number": 397,
     "level": "3 Hit Wonder",
     "creator": "ReJoi",
     "ID": 142386630,
@@ -7960,7 +7940,7 @@
     "firstSeen": "09.12.2026"
   },
   {
-    "number": 399,
+    "number": 398,
     "level": "METALHEADS",
     "creator": "SeMenteGD",
     "ID": 153267425,
@@ -7980,7 +7960,7 @@
     "firstSeen": "09.12.2026"
   },
   {
-    "number": 400,
+    "number": 399,
     "level": "Walter Kaizo",
     "creator": "walter22gd",
     "ID": 149059158,
@@ -8000,7 +7980,7 @@
     "firstSeen": "09.12.2026"
   },
   {
-    "number": 401,
+    "number": 400,
     "level": "Sedulous",
     "creator": "Romlekt",
     "ID": 111126817,
@@ -8020,7 +8000,7 @@
     "firstSeen": "09.12.2026"
   },
   {
-    "number": 402,
+    "number": 401,
     "level": "the impossible kid",
     "creator": "froztbytegd",
     "ID": 139327648,
@@ -8040,7 +8020,7 @@
     "firstSeen": "09.12.2026"
   },
   {
-    "number": 403,
+    "number": 402,
     "level": "Mossfall",
     "creator": "Mossripper",
     "ID": 153252257,
@@ -8060,7 +8040,7 @@
     "firstSeen": "11.12.2026"
   },
   {
-    "number": 404,
+    "number": 403,
     "level": "BABA",
     "creator": "YonabiGD",
     "ID": 138519462,
@@ -8080,7 +8060,7 @@
     "firstSeen": "12.12.2026"
   },
   {
-    "number": 405,
+    "number": 404,
     "level": "Yuh Huh",
     "creator": "Laayte",
     "ID": 153891741,
@@ -8100,7 +8080,7 @@
     "firstSeen": "13.12.2026"
   },
   {
-    "number": 406,
+    "number": 405,
     "level": "Maze of Dread",
     "creator": "LeadDash51",
     "ID": 153872015,
@@ -8120,7 +8100,7 @@
     "firstSeen": "13.12.2026"
   },
   {
-    "number": 407,
+    "number": 406,
     "level": "Cyber Tower",
     "creator": "Kravli",
     "ID": 146736041,
@@ -8140,7 +8120,7 @@
     "firstSeen": "14.12.2026"
   },
   {
-    "number": 408,
+    "number": 407,
     "level": "Song for the Masses",
     "creator": "LordOfDamnation",
     "ID": 152007440,
@@ -8160,7 +8140,7 @@
     "firstSeen": "14.12.2026"
   },
   {
-    "number": 409,
+    "number": 408,
     "level": "Avenge Your Son",
     "creator": "Velvet222",
     "ID": 153971029,
@@ -8180,7 +8160,7 @@
     "firstSeen": "15.12.2026"
   },
   {
-    "number": 410,
+    "number": 409,
     "level": "Deep Dive",
     "creator": "Veznore",
     "ID": 152119373,
@@ -8200,7 +8180,7 @@
     "firstSeen": "15.12.2026"
   },
   {
-    "number": 411,
+    "number": 410,
     "level": "C A T",
     "creator": "Ihatemyselfs",
     "ID": 149555817,
@@ -8220,7 +8200,7 @@
     "firstSeen": "15.12.2026"
   },
   {
-    "number": 412,
+    "number": 411,
     "level": "AFunNightWithFloppy",
     "creator": "LeDuck42",
     "ID": 134181084,
@@ -8240,7 +8220,7 @@
     "firstSeen": "16.12.2026"
   },
   {
-    "number": 413,
+    "number": 412,
     "level": "space race",
     "creator": "nico27z",
     "ID": 146767524,
@@ -8260,7 +8240,7 @@
     "firstSeen": "16.12.2026"
   },
   {
-    "number": 414,
+    "number": 413,
     "level": "Dont Drown",
     "creator": "GingusGongus",
     "ID": 147042313,
@@ -8280,7 +8260,7 @@
     "firstSeen": "16.12.2026"
   },
   {
-    "number": 415,
+    "number": 414,
     "level": "Daniela",
     "creator": "procurador",
     "ID": 139519326,
@@ -8300,7 +8280,7 @@
     "firstSeen": "16.12.2026"
   },
   {
-    "number": 416,
+    "number": 415,
     "level": "Cube Cart Express",
     "creator": "sirlivealot",
     "ID": 146609337,
@@ -8320,7 +8300,7 @@
     "firstSeen": "17.12.2026"
   },
   {
-    "number": 417,
+    "number": 416,
     "level": "From The Stars",
     "creator": "PeakYT",
     "ID": 148637772,
@@ -8340,7 +8320,7 @@
     "firstSeen": "17.12.2026"
   },
   {
-    "number": 418,
+    "number": 417,
     "level": "The Tipito Mountain",
     "creator": "Kalash99Kpc",
     "ID": 153535532,
@@ -8360,7 +8340,7 @@
     "firstSeen": "17.12.2026"
   },
   {
-    "number": 419,
+    "number": 418,
     "level": "MUPPLED Snake",
     "creator": "Enlightenment",
     "ID": 151724979,
@@ -8380,7 +8360,7 @@
     "firstSeen": "17.12.2026"
   },
   {
-    "number": 420,
+    "number": 419,
     "level": "The Nightmare",
     "creator": "xioayang",
     "ID": 146738846,
@@ -8400,7 +8380,7 @@
     "firstSeen": "17.12.2026"
   },
   {
-    "number": 421,
+    "number": 420,
     "level": "tower of treasure",
     "creator": "levldevl",
     "ID": 154122038,
@@ -8420,7 +8400,7 @@
     "firstSeen": "18.12.2026"
   },
   {
-    "number": 422,
+    "number": 421,
     "level": "Gauss",
     "creator": "iownfish",
     "ID": 146601120,
@@ -8440,7 +8420,7 @@
     "firstSeen": "18.12.2026"
   },
   {
-    "number": 423,
+    "number": 422,
     "level": "wistful",
     "creator": "MaddyGMD",
     "ID": 154098223,
@@ -8460,7 +8440,7 @@
     "firstSeen": "18.12.2026"
   },
   {
-    "number": 424,
+    "number": 423,
     "level": "THE CHRONOMANCER",
     "creator": "Custi",
     "ID": 147578368,
@@ -8480,7 +8460,7 @@
     "firstSeen": "18.12.2026"
   },
   {
-    "number": 425,
+    "number": 424,
     "level": "lucidity",
     "creator": "iownfish",
     "ID": 144892892,
@@ -8500,7 +8480,7 @@
     "firstSeen": "18.12.2026"
   },
   {
-    "number": 426,
+    "number": 425,
     "level": "RANDAMNATION",
     "creator": "Crerro",
     "ID": 150478401,
@@ -8520,7 +8500,7 @@
     "firstSeen": "19.12.2026"
   },
   {
-    "number": 427,
+    "number": 426,
     "level": "dazzling",
     "creator": "dazzlingkayla",
     "ID": 140794280,
@@ -8540,7 +8520,7 @@
     "firstSeen": "19.12.2026"
   },
   {
-    "number": 428,
+    "number": 427,
     "level": "Every Night",
     "creator": "zibai",
     "ID": 154172617,
@@ -8560,7 +8540,7 @@
     "firstSeen": "19.12.2026"
   },
   {
-    "number": 429,
+    "number": 428,
     "level": "The LOST Hollow     ",
     "creator": "Netles",
     "ID": 145201557,
@@ -8580,7 +8560,7 @@
     "firstSeen": "19.12.2026"
   },
   {
-    "number": 430,
+    "number": 429,
     "level": "THE WATERWORKS",
     "creator": "Salamonster",
     "ID": 140657791,
@@ -8600,7 +8580,7 @@
     "firstSeen": "19.12.2026"
   },
   {
-    "number": 431,
+    "number": 430,
     "level": "wormhole repair",
     "creator": "SMWG",
     "ID": 146699373,
@@ -8620,7 +8600,7 @@
     "firstSeen": "19.12.2026"
   },
   {
-    "number": 432,
+    "number": 431,
     "level": "8r4ginch8r43vmh",
     "creator": "TheSac9009",
     "ID": 146688768,
@@ -8640,7 +8620,7 @@
     "firstSeen": "19.12.2026"
   },
   {
-    "number": 433,
+    "number": 432,
     "level": "SEESAW CHAOS",
     "creator": "MatejWGD",
     "ID": 154242178,
@@ -8660,7 +8640,7 @@
     "firstSeen": "20.12.2026"
   },
   {
-    "number": 434,
+    "number": 433,
     "level": "halfgrid cliffside",
     "creator": "nmk33",
     "ID": 154136580,
@@ -8668,7 +8648,7 @@
     "rating": "Unrated",
     "userCoins": 3,
     "estimatedTime": 355,
-    "objects": 2190,
+    "objects": 2199,
     "checkpoints": null,
     "twop": false,
     "primarySong": "mirror",
@@ -8678,5 +8658,85 @@
     "SFX": 4,
     "rateDate": "",
     "firstSeen": "20.12.2026"
+  },
+  {
+    "number": 434,
+    "level": "Tanks IO game",
+    "creator": "DerevyashkaRHD",
+    "ID": 154279303,
+    "difficulty": "Demon",
+    "rating": "Unrated",
+    "userCoins": 0,
+    "estimatedTime": 155,
+    "objects": 4163,
+    "checkpoints": null,
+    "twop": true,
+    "primarySong": "Creo - Challenger",
+    "artist": "hyperdemented",
+    "songID": 732008,
+    "songs": 1,
+    "SFX": 4,
+    "rateDate": "",
+    "firstSeen": "21.12.2026"
+  },
+  {
+    "number": 435,
+    "level": "xNyycts attic",
+    "creator": "xNyyct",
+    "ID": 154283577,
+    "difficulty": "Demon",
+    "rating": "Unrated",
+    "userCoins": 0,
+    "estimatedTime": 1005,
+    "objects": 0,
+    "checkpoints": null,
+    "twop": false,
+    "primarySong": "miffy cafe ",
+    "artist": "sakuracloud",
+    "songID": 10012768,
+    "songs": 26,
+    "SFX": 128,
+    "rateDate": "",
+    "firstSeen": "21.12.2026"
+  },
+  {
+    "number": 436,
+    "level": "BalanceYourCheckbook",
+    "creator": "parrett",
+    "ID": 154267534,
+    "difficulty": "Demon",
+    "rating": "Unrated",
+    "userCoins": 0,
+    "estimatedTime": 255,
+    "objects": 4965,
+    "checkpoints": null,
+    "twop": false,
+    "primarySong": "Sneaky Snitch",
+    "artist": "Kevin MacLeod",
+    "songID": 10003156,
+    "songs": 1,
+    "SFX": 10,
+    "rateDate": "",
+    "firstSeen": "21.12.2026"
+  },
+  {
+    "number": 437,
+    "level": "The Five Box Theorem",
+    "creator": "YonabiGD",
+    "ID": 154311867,
+    "difficulty": "Demon",
+    "rating": "Unrated",
+    "userCoins": 0,
+    "estimatedTime": 137,
+    "objects": 1794,
+    "checkpoints": null,
+    "twop": true,
+    "primarySong": "apricot special",
+    "artist": "velvetomo",
+    "songID": 1091340,
+    "songs": 2,
+    "SFX": 1,
+    "rateDate": "",
+    "firstSeen": "21.12.2026"
   }
 ]
