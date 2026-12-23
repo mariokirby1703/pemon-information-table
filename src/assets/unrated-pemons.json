@@ -8541,26 +8541,6 @@
   },
   {
     "number": 428,
-    "level": "The LOST Hollow     ",
-    "creator": "Netles",
-    "ID": 145201557,
-    "difficulty": "Demon",
-    "rating": "Unrated",
-    "userCoins": 3,
-    "estimatedTime": 1161,
-    "objects": 57457,
-    "checkpoints": null,
-    "twop": false,
-    "primarySong": "Awakening of Darkness",
-    "artist": "Daniel Carl",
-    "songID": 10006086,
-    "songs": 8,
-    "SFX": 402,
-    "rateDate": "",
-    "firstSeen": "19.12.2026"
-  },
-  {
-    "number": 429,
     "level": "THE WATERWORKS",
     "creator": "Salamonster",
     "ID": 140657791,
@@ -8580,7 +8560,7 @@
     "firstSeen": "19.12.2026"
   },
   {
-    "number": 430,
+    "number": 429,
     "level": "wormhole repair",
     "creator": "SMWG",
     "ID": 146699373,
@@ -8600,7 +8580,7 @@
     "firstSeen": "19.12.2026"
   },
   {
-    "number": 431,
+    "number": 430,
     "level": "8r4ginch8r43vmh",
     "creator": "TheSac9009",
     "ID": 146688768,
@@ -8620,7 +8600,7 @@
     "firstSeen": "19.12.2026"
   },
   {
-    "number": 432,
+    "number": 431,
     "level": "SEESAW CHAOS",
     "creator": "MatejWGD",
     "ID": 154242178,
@@ -8640,7 +8620,7 @@
     "firstSeen": "20.12.2026"
   },
   {
-    "number": 433,
+    "number": 432,
     "level": "halfgrid cliffside",
     "creator": "nmk33",
     "ID": 154136580,
@@ -8660,7 +8640,7 @@
     "firstSeen": "20.12.2026"
   },
   {
-    "number": 434,
+    "number": 433,
     "level": "Tanks IO game",
     "creator": "DerevyashkaRHD",
     "ID": 154279303,
@@ -8680,7 +8660,7 @@
     "firstSeen": "21.12.2026"
   },
   {
-    "number": 435,
+    "number": 434,
     "level": "xNyycts attic",
     "creator": "xNyyct",
     "ID": 154283577,
@@ -8700,7 +8680,7 @@
     "firstSeen": "21.12.2026"
   },
   {
-    "number": 436,
+    "number": 435,
     "level": "BalanceYourCheckbook",
     "creator": "parrett",
     "ID": 154267534,
@@ -8708,7 +8688,7 @@
     "rating": "Unrated",
     "userCoins": 0,
     "estimatedTime": 255,
-    "objects": 4966,
+    "objects": 4971,
     "checkpoints": null,
     "twop": false,
     "primarySong": "Sneaky Snitch",
@@ -8720,7 +8700,7 @@
     "firstSeen": "21.12.2026"
   },
   {
-    "number": 437,
+    "number": 436,
     "level": "The Five Box Theorem",
     "creator": "YonabiGD",
     "ID": 154311867,
@@ -8740,7 +8720,7 @@
     "firstSeen": "21.12.2026"
   },
   {
-    "number": 438,
+    "number": 437,
     "level": "CogworkConstellation",
     "creator": "BoTT46",
     "ID": 154319762,
@@ -8760,7 +8740,7 @@
     "firstSeen": "22.12.2026"
   },
   {
-    "number": 439,
+    "number": 438,
     "level": "Two Pilot Starskiff ",
     "creator": "FarAwayLand",
     "ID": 154347512,
@@ -8768,7 +8748,7 @@
     "rating": "Unrated",
     "userCoins": 0,
     "estimatedTime": 132,
-    "objects": 13818,
+    "objects": 13845,
     "checkpoints": null,
     "twop": true,
     "primarySong": "WEIGHT (DEMO)",
@@ -8780,7 +8760,7 @@
     "firstSeen": "22.12.2026"
   },
   {
-    "number": 440,
+    "number": 439,
     "level": "Grand Canyon",
     "creator": "ThiKn",
     "ID": 154356045,
@@ -8800,7 +8780,7 @@
     "firstSeen": "22.12.2026"
   },
   {
-    "number": 441,
+    "number": 440,
     "level": "Slow and Steady",
     "creator": "Porqchop",
     "ID": 154341662,
@@ -8820,7 +8800,7 @@
     "firstSeen": "22.12.2026"
   },
   {
-    "number": 442,
+    "number": 441,
     "level": "SuperSlopeStability",
     "creator": "spycold",
     "ID": 154358062,
@@ -8838,5 +8818,65 @@
     "SFX": 14,
     "rateDate": "",
     "firstSeen": "22.12.2026"
+  },
+  {
+    "number": 442,
+    "level": "My nightmaree",
+    "creator": "KAAPZZ",
+    "ID": 120430777,
+    "difficulty": "Demon",
+    "rating": "Unrated",
+    "userCoins": 1,
+    "estimatedTime": 232,
+    "objects": 45728,
+    "checkpoints": null,
+    "twop": false,
+    "primarySong": "Clouds",
+    "artist": "Brooklyn Game Audio",
+    "songID": 10007704,
+    "songs": 4,
+    "SFX": 14,
+    "rateDate": "",
+    "firstSeen": "23.12.2026"
+  },
+  {
+    "number": 443,
+    "level": "Marbroll",
+    "creator": "lonelycube1",
+    "ID": 132517125,
+    "difficulty": "Demon",
+    "rating": "Unrated",
+    "userCoins": 1,
+    "estimatedTime": 668,
+    "objects": 22878,
+    "checkpoints": null,
+    "twop": false,
+    "primarySong": "Retro Beatz",
+    "artist": "ijustrandomlydied",
+    "songID": 296996,
+    "songs": 1,
+    "SFX": 24,
+    "rateDate": "",
+    "firstSeen": "23.12.2026"
+  },
+  {
+    "number": 444,
+    "level": "Howling Mountain",
+    "creator": "WorthWaiting4",
+    "ID": 148287108,
+    "difficulty": "Demon",
+    "rating": "Unrated",
+    "userCoins": 1,
+    "estimatedTime": 588,
+    "objects": 28276,
+    "checkpoints": null,
+    "twop": false,
+    "primarySong": "In Love with the Wind",
+    "artist": "LucidShadowDreamer",
+    "songID": 661299,
+    "songs": 3,
+    "SFX": 11,
+    "rateDate": "",
+    "firstSeen": "23.12.2026"
   }
 ]
