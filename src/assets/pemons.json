@@ -19321,5 +19321,24 @@
     "songs": 8,
     "SFX": 402,
     "rateDate": "23.12.2026"
+  },
+  {
+    "number": 1018,
+    "level": "ROBOT ROCK",
+    "creator": "tookaGD",
+    "ID": 154514556,
+    "difficulty": "Medium Demon",
+    "rating": "Epic",
+    "userCoins": 0,
+    "estimatedTime": 151,
+    "objects": 5710,
+    "checkpoints": null,
+    "twop": true,
+    "primarySong": "Robot Rock Remix",
+    "artist": "BlockGhost",
+    "songID": 854789,
+    "songs": 1,
+    "SFX": 1,
+    "rateDate": "25.12.2026"
   }
 ]
