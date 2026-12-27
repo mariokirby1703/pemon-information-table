@@ -19340,5 +19340,24 @@
     "songs": 1,
     "SFX": 1,
     "rateDate": "25.12.2026"
+  },
+  {
+    "number": 1019,
+    "level": "Stonehenge",
+    "creator": "ThiKn",
+    "ID": 153653803,
+    "difficulty": "Hard Demon",
+    "rating": "Featured",
+    "userCoins": 1,
+    "estimatedTime": 142,
+    "objects": 20390,
+    "checkpoints": null,
+    "twop": false,
+    "primarySong": "The Dead Silence",
+    "artist": "Sylentium",
+    "songID": 573244,
+    "songs": 1,
+    "SFX": 8,
+    "rateDate": "27.12.2026"
   }
 ]
